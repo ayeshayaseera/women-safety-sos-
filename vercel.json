@@ -1,0 +1,6 @@
+   {
+     "rewrites": [
+       { "source": "/api/:path*", "destination": "https://women-safety-sos-52qs.onrender.com/api/:path*" },
+       { "source": "/(.*)", "destination": "/index.html" }
+     ]
+   }
